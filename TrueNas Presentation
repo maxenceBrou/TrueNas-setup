@@ -29,7 +29,8 @@ minimum configuration requirement.
 unless you had an AMD platforms, so a Ryzen 5 or 7 (from the 1st/3rd or 5th generation) can do the trick as long as it is paired with at least 8GiB of RAM, 
 and enough storage, even two 500 GiB HDD mirrored can offer good data security as well as enough storage for
 normal use, as long as you don't work in video/ photo editing or any storage hungry work.
-
+Mirroring is the most cost effective way to secure your data, as everything gets replicated on two different hard drives, which means that
+if one fails, it can be swapped, and the other drives will still hold all of your datas.
  
 
 
